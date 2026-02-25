@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kericha’s Kitchen</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="hero">
+<img src="logo.svg" width="120" height="120" alt="Kericha Logo">
+<h1>Delicious Meals. Made With Love. Delivered With Care.</h1>
+
+<input type="text" placeholder="What are you craving today?">
+<div>
+<button>ORDER NOW</button>
+<button onclick="location.href='menu.html'">VIEW MENU</button>
+</div>
+</header>
+
+<section class="special">
+<h2>🔥 Today’s Special</h2>
+<div id="specialDish"></div>
+</section>
+
+<section>
+<h2>⏰ Limited Offer Ends In</h2>
+<div id="countdown"></div>
+</section>
+
+<section class="reviews">
+<h2>⭐ Customer Reviews</h2>
+<div class="carousel">
+<div class="slides">
+<div>"Taste Happiness in Every Bite" – Amina</div>
+<div>"Homemade Goodness Delivered" – David</div>
+<div>"Where Flavor Meets Love" – Sarah</div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>🚚 Delivery Tracking</h2>
+<div class="progress-bar">
+<div id="progress"></div>
+</div>
+</section>
+
+<div id="popup" class="popup">
+<div class="popup-content">
+<h3>🎁 Get 15% OFF Your First Order!</h3>
+<button onclick="closePopup()">Claim Now</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

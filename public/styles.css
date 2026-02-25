@@ -1,0 +1,67 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: #fffaf5;
+  margin: 0;
+  text-align: center;
+}
+
+.hero {
+  background: linear-gradient(#f8d7da, #5a0f41);
+  color: white;
+  padding: 40px;
+}
+
+button {
+  background: #d4af37;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.special img {
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+.carousel {
+  width: 300px;
+  overflow: hidden;
+  margin: auto;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slides div {
+  min-width: 300px;
+}
+
+.progress-bar {
+  width: 80%;
+  background: #ddd;
+  height: 20px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+#progress {
+  height: 20px;
+  width: 0%;
+  background: #5a0f41;
+  border-radius: 10px;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border: 2px solid #5a0f41;
+}

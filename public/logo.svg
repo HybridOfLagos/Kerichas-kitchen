@@ -1,0 +1,5 @@
+<svg width="120" height="120" viewBox="0 0 200 200">
+<circle cx="100" cy="100" r="95" fill="#f8d7da" stroke="#d4af37" stroke-width="8"/>
+<text x="100" y="90" text-anchor="middle" font-size="28" fill="#5a0f41" font-family="cursive">Kericha</text>
+<text x="100" y="120" text-anchor="middle" font-size="20" fill="#5a0f41" font-family="sans-serif">Kitchen</text>
+</svg>
